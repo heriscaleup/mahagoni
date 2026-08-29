@@ -1,8 +1,8 @@
 import { defineConfig } from 'astro/config';
 
 export default defineConfig({
-  site: 'https://heriscaleup.github.io',
-  base: '/mahagoni',
+  site: 'https://13955cdb62310c.lhr.life',
+  base: '/',
   output: 'static',
   trailingSlash: 'always',
   prefetch: false
