@@ -1,0 +1,17 @@
+<!DOCTYPE html><html lang="en" data-astro-cid-j7pv25f6> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,follow"><meta name="theme-color" content="#f4f1e8"><link rel="icon" href="/mahagoni/favicon.svg" type="image/svg+xml" sizes="any"><link rel="icon" href="/mahagoni/favicon.png" type="image/png"><title>Mahogani Utama Indonesia</title><style>html,body{margin:0;min-height:100%;background:#f4f1e8;color:#171717;font-family:Arial,sans-serif}.locale-loader[data-astro-cid-j7pv25f6]{min-height:100svh;display:grid;place-items:center;text-align:center;padding:24px}.locale-loader[data-astro-cid-j7pv25f6] b[data-astro-cid-j7pv25f6]{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:8px}.locale-loader[data-astro-cid-j7pv25f6] p[data-astro-cid-j7pv25f6]{color:#6f6a62;margin:0}
+</style></head> <body data-astro-cid-j7pv25f6> <div class="locale-loader" data-astro-cid-j7pv25f6><div data-astro-cid-j7pv25f6><b data-astro-cid-j7pv25f6>Mahogani Utama Indonesia</b><p data-astro-cid-j7pv25f6>Preparing the right language…</p></div></div> <script>(function(){const en = "/mahagoni/en/";
+const id = "/mahagoni/id/";
+
+      (() => {
+        let saved = null;
+        try { saved = localStorage.getItem('mahogani-language'); } catch {}
+        if (saved === 'id') return location.replace(id);
+        if (saved === 'en') return location.replace(en);
+
+        const languages = Array.from(navigator.languages || [navigator.language || 'en']);
+        const timezone = (() => { try { return Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch { return ''; } })();
+        const indonesiaZones = new Set(['Asia/Jakarta','Asia/Pontianak','Asia/Makassar','Asia/Jayapura']);
+        const looksIndonesian = languages.some((value) => /^id(?:-|$)/i.test(value) || /[-_]ID$/i.test(value)) || indonesiaZones.has(timezone);
+        location.replace(looksIndonesian ? id : en);
+      })();
+    })();</script> <noscript><p data-astro-cid-j7pv25f6><a href="/mahagoni/id/" data-astro-cid-j7pv25f6>Bahasa Indonesia</a> · <a href="/mahagoni/en/" data-astro-cid-j7pv25f6>English (US)</a></p></noscript> </body></html>
