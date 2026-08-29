@@ -1,7 +1,7 @@
 import { defineConfig } from 'astro/config';
 
 export default defineConfig({
-  site: 'https://ddos-spec.github.io',
+  site: 'https://heriscaleup.github.io',
   base: '/mahagoni',
   output: 'static',
   trailingSlash: 'always',
